@@ -428,3 +428,9 @@ details.rm[open]>p{margin-top:8px}
 .fcn-flow i{align-self:center;font-style:normal;color:var(--accent);font-weight:700}
 @media(prefers-color-scheme:dark){.fcn-flow .tool{color:#0e1116}}
 .fcn-head p.fcn-time{margin:-4px 0 14px;font-weight:600;color:var(--accent);font-size:.95rem}
+.fcn-sec h4{margin:22px 0 8px;font-size:1.05rem}
+.acc-plot .pt.k{fill:var(--accent2)}
+.acc-plot .cn{stroke:var(--muted);stroke-width:1.5;opacity:.55}
+.acc-plot .lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.85rem;color:var(--muted);margin:0 0 6px 8px}
+.acc-plot .lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--accent)}
+.acc-plot .lg i.k2{background:var(--accent2)}

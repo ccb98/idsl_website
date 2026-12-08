@@ -434,3 +434,10 @@ details.rm[open]>p{margin-top:8px}
 .acc-plot .lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.85rem;color:var(--muted);margin:0 0 6px 8px}
 .acc-plot .lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;background:var(--accent)}
 .acc-plot .lg i.k2{background:var(--accent2)}
+.fcn-ex{margin:16px 0 8px}
+.fcn-ex-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fcn-ex-grid div{position:relative;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.fcn-ex-grid img{display:block;width:100%;height:auto}
+.fcn-ex-grid span{position:absolute;left:8px;top:8px;background:rgba(20,24,31,.78);color:#fff;font-size:.78rem;font-weight:600;padding:2px 9px;border-radius:999px}
+.fcn-ex figcaption{margin-top:8px;color:var(--muted);font-size:.85rem}
+@media(max-width:560px){.fcn-ex-grid{grid-template-columns:1fr}}

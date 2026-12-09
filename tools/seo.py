@@ -131,6 +131,8 @@ def not_found():
 
 
 if __name__ == "__main__":
+    import result_dates
+    result_dates.run()  # keeps the "Last updated" lines on the results page in step with the tables
     for page in DESCRIPTIONS:
         process(page)
     sitemap()

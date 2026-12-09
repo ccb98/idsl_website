@@ -43,6 +43,10 @@ The list on `publications.html` is generated from `data/publications.json`. Do n
 
 The site can count visits with [GoatCounter](https://www.goatcounter.com) (free for non-commercial use, no cookies, no personal data, so no consent banner). Sign up, choose a site code (it gives you `CODE.goatcounter.com`), put it in `tools/config.json` as `"goatcounter_code"`, then run `python3 tools/seo.py` and push. Leave it empty to switch counting off.
 
+## Results dates
+
+The ImageNet and object detection results on `fpgaconvnet.html` show a "Last updated" date. `python3 tools/result_dates.py` (also run by `tools/seo.py`) fingerprints the tables in each section, saved in `data/results_dates.json`, and sets the date to today only when a table has changed. So after editing a results table, run `python3 tools/seo.py` and the date updates itself; rewording text does not change it. To cover another results section, add it to `SECTIONS` in `tools/result_dates.py`.
+
 ## Checking links
 
 `python3 tools/check_links.py` tests every external link and groups the results as OK, blocked (bot protection or a login wall, not necessarily broken), unreachable and broken. The weekly workflow runs it too and shows the summary in the Actions run.

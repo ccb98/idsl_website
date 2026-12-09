@@ -441,3 +441,4 @@ details.rm[open]>p{margin-top:8px}
 .fcn-ex-grid span{position:absolute;left:8px;top:8px;background:rgba(20,24,31,.78);color:#fff;font-size:.78rem;font-weight:600;padding:2px 9px;border-radius:999px}
 .fcn-ex figcaption{margin-top:8px;color:var(--muted);font-size:.85rem}
 @media(max-width:560px){.fcn-ex-grid{grid-template-columns:1fr}}
+.fcn-sec p.fcn-updated{margin:-2px 0 10px;color:var(--muted);font-size:.85rem}

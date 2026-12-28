@@ -2226,5 +2226,17 @@
   "venue": "Journal of Systems Architecture - Embedded Systems Design, Vol. 59, pp. 1144-1156",
   "year": null,
   "links": []
+ },
+ {
+  "title": "DMC-Diff: Differentiable Model Composition for Fast Diffusion Model Inference",
+  "authors": "Pengtao Chen, Mingzhu Shen, Peng Ye, Yiren Zhao, Christos-Savvas Bouganis, Tao ChenB",
+  "venue": "IEEE Transactions on Multimedia, 2026",
+  "year": 2026,
+  "links": [
+   {
+    "label": "DOI",
+    "url": "https://doi.org/10.1109/tmm.2026.3765295"
+   }
+  ]
  }
 ]

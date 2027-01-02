@@ -6,5 +6,9 @@
   "detection": {
     "hash": "5d99ae9fae84",
     "date": "2026-12-10"
+  },
+  "segmentation": {
+    "hash": "90569a436604",
+    "date": "2027-01-02"
   }
 }

@@ -19,7 +19,8 @@ STORE = ROOT / "data" / "results_dates.json"
 # key: (heading that opens the section, heading that closes it)
 SECTIONS = {
     "imagenet": ("<h3>ImageNet results</h3>", "<h3>Object detection"),
-    "detection": ("<h3>Object detection", "<h3>MLPerf Tiny benchmark</h3>"),
+    "detection": ("<h3>Object detection", "<h3>Semantic segmentation"),
+    "segmentation": ("<h3>Semantic segmentation", "<h3>MLPerf Tiny benchmark</h3>"),
 }
 LINE = re.compile(r'<p class="fcn-updated">.*?</p>')
 
